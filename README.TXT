@@ -19,8 +19,6 @@ list.
 
 
 
-
-
 Question and answers
 
 22. By using the getName methode, I am able to quickly make more student objects.
@@ -36,4 +34,22 @@ Question 31
 true = bolean 
 “33” = integer
 3.1415 = float/double
+
+Question 32
+To add a new field to a circle object you would need to go into the circle's class and add it there ( with the help of the editor mode). 
+
+Question 33.
+public void send (String message)            //no returns 
+
+Question 34.
+public int average (int a, int b) {          //return is in the method
+return (int a + int b)/2 ;
+}
+
+Question 35. 
+It is an object. In beteween your hands you have a specific book, "Object first with java". Its class would be book. This is because what you have is an altered version of the class book. There exists hundred of thousands of other objects that are classified in the class "book". For example, any other unique book. 
+
+36. No, an object can only be from one class. Any given object is created by its unique class. For example, the class circle, can only create objects that have the caracteristics of a circle. It would be incapable of recreating a shape similar to of a square. 
+
+
 
